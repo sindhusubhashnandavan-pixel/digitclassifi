@@ -1,0 +1,6 @@
+{
+  "name": "Handwriting MNIST Digit Classifier",
+  "description": "A refined web application that classifies handwritten digits using machine learning. Features a smooth drawing canvas and real-time predictions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
